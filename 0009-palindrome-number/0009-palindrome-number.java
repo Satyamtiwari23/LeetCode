@@ -11,8 +11,6 @@ class Solution {
             reversed = reversed * 10 + digit;
             x /= 10;
         }
-    
         return original == reversed;
-    }
-    
+    }  
 }
